@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ContactHub - Smart Contact Manager</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet">
+            <link rel="icon" href="images/Phone_icon.png">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/media.css">
+    </head>
+    <body>
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg py-3 mb-4 bg-body">
+            <div class="container d-flex">
+               <div class="nav-left d-flex align-items-center">
+                 <div
+                    class="address-icon d-flex justify-content-center align-items-center me-3 ">
+                    <i class="fa-solid fa-address-book fa-lg "
+                        style="color: rgb(255, 255, 255);"></i>
+                </div>
+                <div class="nav-title">
+                    <h1
+                        class="navbar-brand m-0 p-0">Contact<span>Hub</span></h1>
+                    <p class="m-0">Smart Contact Manager</p>
+                </div>
+               </div>
+                
+                    <div
+                        class=" ms-auto d-flex column-gap-2 align-items-center">
+
+                        <button class="addContact large  py-2 px-3">
+                            <i class="fa-solid fa-plus fa-xs"
+                                style="color: rgb(255, 255, 255);"></i>
+                            Add Contact
+                        </button>
+
+                         <button class="addContact d-none smallScreen  py-2 px-3">
+                            <i class="fa-solid fa-plus fa-xs"
+                                style="color: rgb(255, 255, 255);"></i>
+                            Add 
+                        </button>
+                        <div
+                            class="navIconHover cursor d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-bell "
+                                style="color: #6a7282;"></i></div>
+                        <div
+                            class="navIconHover cursor d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-gear "
+                                style="color: #6a7282;"></i></div>
+                        <img src="images/avatar.jpg" alt="avatar"
+                            class="avatar">
+                    
+                </div>
+            </div>
+        </nav>
+
+        <div class="container ">
+            <div class="row  gy-5 ">
+                <div class="col-lg-4">
+                    <div class="content d-flex column-gap-3 p-3 bg-body">
+                        <div
+                            class="users d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-users fa-lg"
+                                style="color: #ffffff;"></i>
+                        </div>
+                        <div class="content-value d-flex flex-column">
+                            <p class="total m-0">Total</p>
+                            <p class="value m-0 users-total">0</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-4">
+                    <div class="content d-flex column-gap-3 p-3 bg-body">
+                        <div
+                            class="star d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-star"
+                                style="color: rgb(255, 255, 255);"></i>
+                        </div>
+                        <div class="content-value d-flex flex-column">
+                            <p class="total m-0">Total</p>
+                            <p class="value favTotal m-0">0</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-4">
+                    <div class="content d-flex column-gap-3 p-3 bg-body">
+                        <div
+                            class="heart d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-heart-pulse"
+                                style="color: rgb(255, 255, 255);"></i>
+                        </div>
+                        <div class="content-value d-flex flex-column">
+                            <p class="total m-0">Total</p>
+                            <p class="value m-0 emTotal">0</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-9 allContact d-flex flex-column ">
+                    <h2>All Contacts</h2>
+                    <p class="p1">Manage and organize your 0 contacts</p>
+                    <div
+                        class="search d-flex  align-items-center position-relative">
+                        <i
+                            class="fa-solid search-icon fa-magnifying-glass fa-sm position-absolute"
+                            style="color: #99a1af;"></i>
+                        <input type="test" class="form-control searchInput"
+                            id="searchContact"
+                            placeholder="Search by name, phone, or email...">
+                    </div>
+
+                    <div 
+                        class="displayContact  flex-grow-1  align-items-center d-flex  flex-column justify-content-center mt-3 ">
+                        <div
+                            class="addressContact d-flex align-items-center justify-content-center mb-3">
+                            <i class="fa-solid fa-address-book fa-xl "
+                                style="color: #D1D5DC;"></i>
+                        </div>
+                        <p class="noContact m-0">No contacts found</p>
+                        <p class="clickAdd m-0">Click "Add Contact" to get
+                            started</p>
+                    </div>
+<!-- card display -->
+                    <div class="row gy-4 cardContact mt-3">
+                   
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3  ">
+                    <div class="fav mb-4 bg-body pb-2 ">
+                        <div
+                            class="fav-top d-flex align-items-center column-gap-2 p-3">
+                            <div
+                                class="star-2 d-flex align-items-center justify-content-center">
+                                <i class="fa-solid fa-star fa-sm"
+                                    style="color: rgb(255, 255, 255);"></i>
+                            </div>
+                            <div class="fav-content">
+                                <p class="m-0 fav-p1">Favorites</p>
+                                <p class="m-0 fav-p2">Quick access to starred
+                                    contacts</p>
+                            </div>
+                        </div>
+                        <div
+                            class="fav-bottom d-flex justify-content-center align-items-center bg-body noFav">
+                            <p>No favorites yet</p>
+                        </div> 
+                        <div class="favorite px-2 bg-body cursor mt-3">
+
+
+                           
+</div>
+
+                   
+
+                    </div>
+
+                    <div class="fav bg-body pb-2">
+                        <div
+                            class="emergency-top d-flex align-items-center column-gap-2 p-3">
+                            <div
+                                class="heart-2 d-flex align-items-center justify-content-center">
+                                <i class="fa-solid fa-heart-pulse"
+                                    style="color: rgb(255, 255, 255);"></i>
+                            </div>
+                            <div class="fav-content">
+                                <p class="m-0 fav-p1">Emergency</p>
+                                <p class="m-0 fav-p2">Important contacts for
+                                    urgent calls</p>
+                            </div>
+                        </div>
+                        <div
+                            class="fav-bottom d-flex justify-content-center align-items-center bg-body noFav">
+                            <p>No emergency contacts</p>
+                        </div>
+           <div class="favorite emg px-2  bg-body cursor d-none mt-3">
+ 
+
+                           
+</div>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="blur w-100 h-100 d-none ">
+            <div class="contact p-3 mx-auto ">
+                <div
+                    class="top d-flex align-items-center justify-content-between pb-2">
+                    <h2>Add New Contact</h2>
+                    <div
+                        class="close d-flex align-items-center justify-content-center cursor">
+                        <i class="fa-solid fa-xmark fa-sm"
+                            style="color: #99a1af;"></i>
+                    </div></div>
+                <div class="info">
+                    <div
+                        class="photo d-flex justify-content-center align-items-center rounded-circle mx-auto mt-4">
+                        <i class="fa-solid fa-user fa-xl"
+                            style="color: rgb(255, 255, 255);"></i>
+                    </div>
+                    <input type="file" id="fileInput" hidden>
+
+                    <label for="fileInput"
+                        class="upload-btn py-1 px-2 d-flex align-items-center mx-auto mt-2  column-gap-1 cursor">
+                        <i class="fa-solid fa-camera fa-sm"></i>
+                        <p class="m-0"> Change Photo</p>
+                    </label>
+
+                    <div class="col-12">
+                        <label for="contactName ">
+                            <p class="m-0 label mt-3">Full Name <span
+                                    class="red">*</span></p>
+                        </label>
+
+                        <input oninput="validateAllInput(this)" type="test" class="form-control mb-3 bg-input"
+                            id="contactName"
+                            placeholder="Enter full name">
+                            <p class="nameWarning m-1 d-none">Name should contain only letters and spaces (2-50 characters)</p>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="contactNumber">
+                            <p class="m-0 label">Phone Number <span
+                                    class="red">*</span></p>
+                        </label>
+
+                        <input oninput="validateAllInput(this)" type="test" class="form-control  mb-3 bg-input"
+                            id="contactNumber"
+                            placeholder="e.g., 01012345678">
+                            <p class="nameWarning m-1 d-none">Please enter a valid Egyptian phone number</p>
+                    </div>
+                    <div class="col-12">
+                        <label for="contactEmail">
+                            <p class="m-0 label">Email Address</p>
+                        </label>
+
+                        <input type="test" class="form-control  mb-3 bg-input"
+                            id="contactEmail"
+                            placeholder="name@example.com"></div>
+
+                    <div class="col-12"> <label for="">
+                            <p class="m-0 label">Address</p>
+                        </label>
+
+                        <input type="test" class="form-control mb-3 bg-input"
+                            id="contactAddress"
+                            placeholder="Enter address"></div>
+                    <div class="col-12">
+                        <label for="contactGroup">
+                            <p class="m-0 label">Group</p>
+                        </label>
+                        <select class="form-select bg-input  mb-3"
+                            id="contactGroup">
+                            <option value>Select a group</option>
+                            <option value="family">Family</option>
+                            <option value="friends">Friends</option>
+                            <option value="other">Other</option>
+                            <option value="work">Work</option>
+                            <option value="school">School</option>
+                        </select>
+
+                    </div>
+
+                    <div class="col-12"> <label for="contactNote">
+                            <p class="m-0 label">Notes</p>
+                        </label> <textarea class="  mb-4 form-control bg-input"
+                            id="contactNote" rows="2"
+                            placeholder="Add notes about this contact"></textarea></div>
+                    <div
+                        class="contactCheck d-flex align-items-center column-gap-3 mb-4">
+
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" id="contactFav"
+                                class="me-1 cursor">
+                            <label for="contactFav" class="favLabel">
+                                <i class="fa-solid fa-star fa-sm"
+                                    style="color: rgb(255, 212, 59);"></i>
+                                Favorite
+                            </label>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <input type="checkbox" id="contactEmg"
+                                class="me-1 cursor">
+                            <label for="contactEmg" class="favLabel">
+                                <i class="fa-solid fa-heart-pulse fa-sm"
+                                    style="color: rgb(255, 0, 0);"></i>
+                                Emergency
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="contactBtn">
+                        <div class="row">
+                            <div class="col-6">
+                                <button class="saveContact  py-2 px-3 w-100 ">
+                                    Add Contact</button>
+                            </div>
+                            <div class="col-6">
+                                <button class="cancel  py-2 px-3 w-100">
+                                    Cancel</button>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    </body>
+</html>

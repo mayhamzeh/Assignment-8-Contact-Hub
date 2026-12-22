@@ -1,0 +1,644 @@
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #F8FAFC;
+}
+
+.address-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #6B2FFB;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px 2px #6c2ffb2d;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar-brand span {
+    color: #6B2FFB;
+}
+
+.nav-title p {
+    font-size: 12px;
+    color: #6a7282;
+    font-weight: 500;
+}
+
+.addContact {
+    background-color: #6B2FFB;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.5s;
+}
+
+.saveContact {
+    background-color: #6B2FFB;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.5s;
+}
+
+.saveContact:hover{
+        box-shadow: 0px 10px 20px 2px #6c2ffb2d;
+
+}
+
+.addContact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 10px 20px 2px #6c2ffb2d;
+
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+.gray {
+    color: #6A7282;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    border: 2px solid #F5F7F9;
+
+}
+
+.navbar {
+    border: 2px solid #F5F7F9;
+}
+
+.navIconHover {
+    background-color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    transition: background-color .5s;
+}
+
+.navIconHover:hover {
+    background-color: #F3F4F6;
+}
+
+.users {
+    background-color: #1F6EFF;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #1f6dff55;
+}
+
+.star {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background: linear-gradient(30deg, #FF7A00, #FFB000);
+    box-shadow: 0px 0px 10px #ff7b003d;
+}
+
+.star-2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(30deg, #FF7A00, #FFB000);
+    box-shadow: 0px 0px 10px #ff7b003d;
+}
+
+
+.heart {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #F10034;
+    box-shadow: 0px 0px 10px #f1003444;
+
+}
+
+.total {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6a7282;
+    text-transform: uppercase;
+    word-spacing: 2px;
+}
+
+.value {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.content {
+    border: 3px solid #e8e8e883;
+    border-radius: 20px;
+    transition: all 0.5s;
+}
+
+.content:hover {
+    box-shadow: 0 5px 10px -8px rgba(0, 0, 0, 0.4);
+}
+
+.allContact h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.p1 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+
+.form-control, .form-select{
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+input.form-control::placeholder {
+    color: #99a1af;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.form-control:focus ,.form-select:focus {
+    border-color: #6B2FFB;
+    outline: 0;
+    box-shadow: 0px 0px 5px #6c2ffb5b;
+}
+
+.search-icon {
+    top: 50%;
+    left: 1.5%;
+}
+
+
+.searchInput {
+    padding-left: 40px;
+}
+
+.addressContact {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #F3F4F6;
+}
+
+.noContact {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6a7282;
+}
+
+.clickAdd {
+    font-weight: 400;
+    font-size: 14px;
+    color: #99a1af;
+}
+
+.emergency-top {
+    background-color: #FEF2F2;
+
+}
+
+.fav {
+    border-radius: 20px;
+    border: 2px solid #F5F7F9;
+    overflow: hidden;
+}
+
+.noFav {
+    height: 100px;
+
+}
+
+.fav-top {
+    background-color: #FFF8ED;
+}
+
+.fav-p1 {
+    font-weight: 600;
+}
+
+.fav-p2 {
+    font-size: 11px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+.fav-bottom p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #99a1af;
+}
+
+.heart-2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #F10034;
+    box-shadow: 0px 0px 10px #f1003444;
+}
+
+
+.top{
+    border-bottom: 1px solid #cbcccc5a;
+}
+
+.top h2{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.close{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    transition: all 0.5s;
+
+}
+
+
+.close:hover{
+  background-color: #F3F4F6;
+
+}
+
+.photo{
+    width: 80px;
+    height: 80px;
+    background-color: #2371FF;
+}
+
+.upload-btn{
+background-color: #F3F4F6;
+border-radius: 5px;
+font-size: 14px;
+color: #364153;
+font-weight: 500;
+width: fit-content;
+}
+
+.upload-btn:hover{
+background-color: #E5E7EB;
+}
+
+.red{
+    color: red;
+}
+
+.label{
+    font-size: 14px;
+    font-weight: 500;
+    color: #364153;
+}
+
+.bg-input{
+   background-color: #F9FAFB;
+}
+
+.form-select {
+    
+    background-image: none;
+ 
+}
+
+textarea{
+    resize: none;
+}
+
+textarea::placeholder {
+  color: #99a1af;
+    font-size: 14px;
+    font-weight: 400;
+}
+ .blur {overlay: auto;
+    position:fixed;
+     inset: 0;
+    z-index: 9999;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.2);
+     backdrop-filter: blur(5px); 
+} 
+.contact{
+    border-radius: 20px;
+    margin-top: 40px;
+    background-color: white;
+    width: 500px;
+    max-height: 90vh;
+    overflow: auto;
+      scrollbar-width: none;
+
+}
+
+input[type="checkbox" i] {
+width: 20px;
+height: 20px;
+}
+
+.favLabel{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+.cancel{
+        background-color: #ededed;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+    
+ 
+}
+
+.cancel:hover{
+background-color: #E5E7EB;
+}
+
+.cards{
+background-color: white;
+    border: 3px solid #e8e8e883;
+        border-radius: 10px;
+
+
+}
+
+.img{
+    width: 60px;
+    height: 60px;
+    background-color: #FA185E;
+    border-radius: 10px;
+    
+
+}
+
+.star-img{
+    background-color:#FFB900 ;
+    border: 1px white solid;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: 0;
+    right: -5px;
+   
+}
+
+
+
+.heart-img{
+    background-color:#FA185E ;
+    border: 1px white solid;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    bottom: 0;
+    right: -5px;
+}
+
+.nameInput{
+    font-weight: 600;
+}
+
+.phone{
+    width: 20px;
+    height: 20px;
+    background-color: #DBEAFE;
+    border-radius: 5px;
+}
+
+.phone-sec p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+.email{
+    
+    width: 20px;
+    height: 20px;
+    background-color: #EDE9FE;
+    border-radius: 5px;
+}
+
+.location{
+     width: 20px;
+    height: 20px;
+    background-color: #D0FAE5;
+    border-radius: 5px;
+}
+
+.email-sec p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #4a5565;
+}
+
+.select{
+    background-color: #F3F4F6;
+    color: #364153;
+    font-size: 11px;
+    font-weight: 500;
+    width: fit-content;
+    border-radius: 5px;
+}
+
+.emrg{
+      background-color: #FFF1F2;
+    font-size: 11px;
+    font-weight: 500;
+    width: fit-content;
+    border-radius: 5px;
+    color: #eb0040;
+}
+
+.info{
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.145);
+}
+
+.pen-icon, .delete-icon{
+     width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    color:#656e7c;
+    transition: all 0.5s;
+}
+.pen-icon:hover{
+     width: 30px;
+    height: 30px;
+    color: #4F39F6;
+    background-color: #EEF2FF;
+    border-radius: 5px;
+}
+
+.delete-icon:hover{
+     width: 30px;
+    height: 30px;
+    color: #FF2056;
+    background-color: #FFF1F2;
+    border-radius: 5px;
+}
+.heart-icon{
+  width: 30px;
+    height: 30px;
+    background-color: #FFF1F2;
+    color: #FF2056;
+    border-radius: 5px;
+}
+
+.heart-icon:hover{
+    background-color: #FFE4E6;
+}
+.icon{
+    
+    width: 30px;
+    height: 30px;
+    background-color: #EDE9FE;
+    border-radius: 5px;
+}
+.star-icon{
+        
+    width: 30px;
+    height: 30px;
+    background-color: #FFFBEB;
+    border-radius: 5px;
+}
+
+.star-icon:hover{
+    background-color: #FEF3C6;
+}
+
+.icon:hover{
+  background-color:#EDE9FE;
+}
+.location-icon:hover{
+    background-color: #D0FAE5;
+}
+.location-icon{
+     width: 30px;
+    height: 30px;
+    background-color: #D0FAE5;
+    border-radius: 5px;
+}
+
+
+.favourite-content {
+background-color: #F9FAFB;
+border-radius: 10px;
+    transition: all 0.5s;
+
+}
+.img-fav{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #EE006E;
+    color: white;
+}
+
+.fav-p1{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.fav-p2{
+    font-size: 12px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+.phone-icon{
+    width: 30px;
+    height: 30px;
+    background-color: #bdecd9;
+    border-radius: 5px;
+    color: #00BC7D;
+    transition: all 0.5s;
+}
+
+.phone-iconEmg{
+width: 30px;
+    height: 30px;
+    background-color: #FFF1F2;
+    border-radius: 5px;
+    color: #FF2056;
+    transition: all 0.5s;
+}
+
+.favourite-content:hover {
+background-color: #FFFBEB;
+
+}
+
+.favourite-content:hover .phone-icon {
+color: white;
+background-color: #00BC7D;
+}
+
+.emergency{
+background-color: #F9FAFB;
+border-radius: 10px;
+    transition: all 0.5s;
+
+}
+
+.emergency:hover {
+background-color: #FFF1F2;
+
+}
+
+.emergency:hover .phone-iconEmg {
+color: white;
+background-color: #FF2056;
+}
+
+
+.notChecked{
+       width: 30px;
+    height: 30px;
+    border-radius: 5px;
+   color: #6A7282;
+}
+
+.notChecked:hover{
+    color: #FFB900;
+    background-color: #F3F4F6;
+}
+
+.notEmg{
+           width: 30px;
+    height: 30px;
+    border-radius: 5px;
+   color: #6A7282;
+}
+
+.notEmg:hover{
+    color: #FF2056;
+    background-color:#F3F4F6 ;
+}
+
+.nameWarning{
+    font-size: 12px;
+    font-weight: 400;
+    color: red;
+}
+
+#contactName , #contactNumber{
+    margin-bottom: 0 !important;
+}

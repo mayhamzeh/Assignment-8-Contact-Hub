@@ -1,0 +1,13 @@
+@media screen and (max-width: 1024px) {
+    .navIconHover {
+        display: none !important;
+    }
+
+    .smallScreen {
+        display: block !important;
+    }
+
+    .large {
+        display: none !important;
+    }
+}
