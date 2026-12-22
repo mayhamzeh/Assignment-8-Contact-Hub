@@ -642,3 +642,13 @@ background-color: #FF2056;
 #contactName , #contactNumber{
     margin-bottom: 0 !important;
 }
+
+.blur {
+    position: fixed;
+    z-index: 1000 !important;
+}
+
+.swal2-container {
+    position: fixed !important;
+    z-index: 999999 !important;
+}

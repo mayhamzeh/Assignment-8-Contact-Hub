@@ -1,3 +1,4 @@
+
 var addContactBtn = document.querySelector('.addContact')
 var contactScreen = document.querySelector('.blur')
 var closeBtn = document.querySelector('.close')
@@ -59,6 +60,45 @@ cancelBtn.addEventListener('click', function () {
 })
 
 
+// Check if Contact Already Exists
+function checkContactExists() {
+
+    return contacts.some(function (contact, index) {
+
+        return contact.name.trim().toLowerCase() == contactName.value.trim().toLowerCase() &&
+            contact.number.trim() == contactNumber.value.trim() &&
+            (!isUpdate || index != myIndex)
+
+    })
+
+}
+
+
+// Check Duplicate When Leaving Phone Input
+contactNumber.addEventListener('blur', function () {
+
+    if (contactName.value.trim() == '' || contactNumber.value.trim() == '') {
+        return
+    }
+
+    if (!validateAllInput(contactName) || !validateAllInput(contactNumber)) {
+        return
+    }
+
+    if (checkContactExists()) {
+
+        Swal.fire({
+            title: "Duplicate Phone Number",
+            text: "A contact with this phone number already exists: " + contactNumber.value,
+            icon: "error",
+            confirmButtonText: "OK"
+        })
+
+    }
+
+})
+
+
 // Add or Update Contact
 saveContact.addEventListener('click', function () {
 
@@ -66,13 +106,38 @@ saveContact.addEventListener('click', function () {
         return
     }
 
+    // Check Duplicate Before Saving
+    if (checkContactExists()) {
+
+        Swal.fire({
+            title: "Duplicate Phone Number",
+            text: "A contact with this phone number already exists: " + contactNumber.value,
+            icon: "error",
+            confirmButtonText: "OK"
+        })
+
+        return
+    }
+
     if (isUpdate == true) {
 
         updateProduct()
 
+        Swal.fire({
+            title: "Updated!",
+            text: "Contact has been updated successfully.",
+            icon: "success"
+        })
+
     } else {
 
         addContact()
+
+        Swal.fire({
+            title: "Added!",
+            text: "Contact has been added successfully.",
+            icon: "success"
+        })
 
     }
 
@@ -145,7 +210,7 @@ function displayContact(searchTerm = '') {
         if (
             !contacts[i].name.toLowerCase().includes(searchTerm.toLowerCase()) &&
             !contacts[i].number.toLowerCase().includes(searchTerm.toLowerCase()) &&
-            !contacts[i].email.toLowerCase().includes(searchTerm.toLowerCase())
+            !(contacts[i].email || '').toLowerCase().includes(searchTerm.toLowerCase())
         ) {
             continue
         }
@@ -348,11 +413,34 @@ function displayContact(searchTerm = '') {
 // Delete Contact
 function deleteProduct(index) {
 
-    contacts.splice(index, 1)
+    Swal.fire({
+        title: "Are you sure?",
+        text: "You won't be able to undo this action!",
+        icon: "warning",
+        showCancelButton: true,
+        confirmButtonColor: "#d33",
+        cancelButtonColor: "#3085d6",
+        confirmButtonText: "Yes, delete it!",
+        cancelButtonText: "Cancel"
+    }).then(function (result) {
 
-    localStorage.setItem('allContacts', JSON.stringify(contacts))
+        if (result.isConfirmed) {
 
-    displayContact(searchInput.value)
+            contacts.splice(index, 1)
+
+            localStorage.setItem('allContacts', JSON.stringify(contacts))
+
+            displayContact(searchInput.value)
+
+            Swal.fire({
+                title: "Deleted!",
+                text: "Contact has been deleted successfully.",
+                icon: "success"
+            })
+
+        }
+
+    })
 
 }
 
